@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi there! 👋 I'm Bhoovi
 
-<!--
-**bhoovigupta/bhoovigupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+👩‍💻 About Me
+- Currently learning C++, DSA and OOPS.
+- Interested in problem-solving and software development.
+- Exploring Operating Systems and Computer Science fundamentals.
+- Working towards becoming a better developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack
+- Languages: C++, C
+- Core Concepts: DSA, OOPS, Operating Systems
+- Tools: Git, GitHub, VS Code
+
+📚 Currently Working on
+- Practising Data Structures and Algorithms
+- Improving my problem-solving skills.
+- Building projects to apply my programming knowledge.
+
+📫 Goals
+- Solve more coding problems.
+- Build practical projects.
+- Contribute to open-source projects.
+
+Thanks for visiting my profile! 😊
+
+
